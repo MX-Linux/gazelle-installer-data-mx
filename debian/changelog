@@ -1,3 +1,9 @@
+gazelle-installer-data (26.11.01mx25) mx; urgency=medium
+
+  * live-to-installed: own dkms signing key for the installed system
+
+ -- Dolphin Oracle <dolphinoracle@gmail.com>  Sat, 28 Nov 2026 16:35:42 -0500
+
 gazelle-installer-data (26.10.01mx25) mx; urgency=medium
 
   * add zram and swapfile checkbox variables
